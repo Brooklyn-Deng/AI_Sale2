@@ -1,0 +1,28 @@
+.idea/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Local runtime data
+attendance_excel/
+face_database/
+product_database/
+prediction_results/
+product_pictures/
+Face_feature_get/
+
+# Large local model assets
+model_data/
+nets/logs/
+
+# Local generated media
+label_visualization/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
